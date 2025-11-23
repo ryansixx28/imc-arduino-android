@@ -1,0 +1,8 @@
+// ESTE ARCHIVO QUEDA CASI VACÍO
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}

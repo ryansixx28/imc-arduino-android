@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">IMC BT Android</string>
+    <string name="gcm_defaultSenderId" translatable="false">499002988782</string>
+    <string name="google_api_key" translatable="false">AIzaSyCrRfKiwKUfSKtjA2VGn0WBkpUV4fSYfkQ</string>
+    <string name="google_app_id" translatable="false">1:499002988782:android:137e0fc5a86411d8defbff</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCrRfKiwKUfSKtjA2VGn0WBkpUV4fSYfkQ</string>
+    <string name="google_storage_bucket" translatable="false">appimc-29688.firebasestorage.app</string>
+    <string name="project_id" translatable="false">appimc-29688</string>
+    <string name="title_activity_splash">SplashActivity</string>
+    <style name="Theme.Material3.DayNight.NoActionBar" parent="android:Theme.Material.Light.NoActionBar"/>
+</resources>
